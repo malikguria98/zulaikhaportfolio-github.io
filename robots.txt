@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private directories
+Disallow: /assets/cv-zulaikha-zahoor.pdf
+
+# Sitemaps
+Sitemap: https://zulaikhazahoor.com/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 5

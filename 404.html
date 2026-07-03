@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Zulaikha Zahoor Portfolio</title>
+  <meta name="description" content="Oops! The page you were looking for doesn't exist. Return to Zulaikha Zahoor's portfolio.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563EB'/><text y='22' x='4' font-size='18' font-family='Arial' font-weight='bold' fill='white'>ZZ</text></svg>">
+  <style>
+    body { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--clr-bg); text-align:center; padding:2rem; }
+    .error-page { max-width:600px; }
+    .error-number {
+      font-family:var(--font-heading); font-size:clamp(6rem,20vw,12rem); font-weight:800; line-height:1;
+      background:var(--grad-primary); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+      margin-bottom:1rem;
+    }
+    .error-title { font-size:var(--fs-3xl); margin-bottom:1rem; }
+    .error-desc { color:var(--clr-text-muted); margin-bottom:2rem; font-size:var(--fs-lg); }
+    .error-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+    .floating-icon { font-size:3rem; margin-bottom:1.5rem; display:block; animation:floatY 3s ease-in-out infinite; color:var(--clr-primary); }
+    @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+  </style>
+</head>
+<body>
+  <main class="error-page" id="main-content">
+    <span class="floating-icon"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></span>
+    <div class="error-number" aria-label="404 error">404</div>
+    <h1 class="error-title">Page Not Found</h1>
+    <p class="error-desc">Oops! Looks like this page went on a digital vacation. Let's get you back on track.</p>
+    <div class="error-actions">
+      <a href="index.html" class="btn btn-primary btn-lg">
+        <i class="fa-solid fa-house" aria-hidden="true"></i>
+        Back to Home
+      </a>
+      <a href="index.html#contact" class="btn btn-secondary btn-lg">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        Contact Me
+      </a>
+    </div>
+    <p style="margin-top:3rem;font-size:var(--fs-sm);color:var(--clr-text-muted);">
+      Looking for something specific? <a href="index.html#contact" style="color:var(--clr-primary);">Get in touch</a> and I'll help you find it.
+    </p>
+  </main>
+  <script>document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light');</script>
+</body>
+</html>
